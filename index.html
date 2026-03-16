@@ -6,16 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        html,body{
+            scrollbar-width: none;
+        }
         #canvas1{
             border: 2px solid black;
             position: absolute;
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
+            width: 100vw;
+            /* height: 100vh; */
             max-width: 100%;
             max-height: 100%;
-            image-rendering: crisp-edges;
             image-rendering: pixelated;
+            image-rendering: crisp-edges;
         }
         #assets{
             display: none;
@@ -26,7 +31,7 @@
 <body>
     <canvas id="canvas1"></canvas>
     <div id="assets">
-        <img src="https://www.frankslaboratory.co.uk/downloads/141/tilemap1.png" alt="" id="tile_map">
+        <img src="/map.png" alt="" id="tile_map">
         <img src="https://www.frankslaboratory.co.uk/downloads/141/full_map.png" alt="" id="full_map">
     </div>
     <script src="game.js" type="module"></script>

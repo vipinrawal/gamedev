@@ -1,6 +1,7 @@
 export class Camera{
-    constructor(map, width, height){
+    constructor(map, width, height, player){
         this.map = map;
+        this.player = player
         this.width = width;
         this.height = height;
         this.x = 0;

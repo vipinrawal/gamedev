@@ -1,8 +1,9 @@
 import { Map } from "./map.js";
 import { Camera } from "./camera.js";
 
-const GAME_WIDTH = 512;
-const GAME_HEIGHT = 512;
+const view = 10
+const GAME_WIDTH = (new Map().tileSize * view) * 2;
+const GAME_HEIGHT = (new Map().tileSize * view);
 
 class Game{ 
     constructor(){
@@ -14,7 +15,6 @@ class Game{
             if(this.keys.indexOf(e.key) == -1){
                 this.keys.unshift(e.key);
             }
-            console.log(this.keys);
         })
 
         window.addEventListener("keyup", e => {
@@ -22,8 +22,6 @@ class Game{
             if(index > -1){
                 this.keys.splice(index, 1);
             }
-            console.log(this.keys);
-            
         })
     }
     update(deltaTime){
