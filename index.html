@@ -12,8 +12,10 @@
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            max-width: 95%;
-            max-height: 95%;
+            max-width: 100%;
+            max-height: 100%;
+            image-rendering: crisp-edges;
+            image-rendering: pixelated;
         }
         #assets{
             display: none;
@@ -24,6 +26,7 @@
 <body>
     <canvas id="canvas1"></canvas>
     <div id="assets">
+        <img src="https://www.frankslaboratory.co.uk/downloads/141/tilemap1.png" alt="" id="tile_map">
         <img src="https://www.frankslaboratory.co.uk/downloads/141/full_map.png" alt="" id="full_map">
     </div>
     <script src="game.js" type="module"></script>
