@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Blockly Setup</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    main{
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    #blocklyDiv {
+      width: 25%;
+      height: 100vh;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <button onclick="runCode()">run</button>
+    <div id="blocklyDiv"></div>
+  </main>
+
+  <script src="https://unpkg.com/blockly/blockly.min.js"></script>
+  <script src="blocks.js"></script>
+  <script src="runcode.js"></script>
+  <!-- <script src="arrow.js"></script> -->
+  <script src="script.js"></script>
+</body>
+
+</html>
